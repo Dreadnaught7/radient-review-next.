@@ -1,0 +1,89 @@
+{
+  "version": "1.0",
+  "assets": [
+    {
+      "slug": "reclaiming-the-american-city",
+      "title": "Reclaiming the American City",
+      "description": "Conceptual illustration of a neighborhood block, existing buildings and a planted vacant lot. Not a map or depiction of a specific property.",
+      "asset": "editorial-visuals/reclaiming-the-american-city.svg",
+      "type": "original conceptual vector illustration",
+      "creator": "Consonance editorial production, AI-assisted SVG construction",
+      "created": "2026-12-15",
+      "source": "Original geometry created for this edition; no imported imagery, fonts, external assets or data",
+      "rights": "No third-party asset license required; no claim of copyright exclusivity or CC0 dedication",
+      "attribution": "Consonance Intelligence · Conceptual illustration",
+      "evidence": false,
+      "qualification": "Original geometry and source inspected; not documentary or quantitative evidence"
+    },
+    {
+      "slug": "economics-of-survival",
+      "title": "The Economics of Survival",
+      "description": "Conceptual illustration of a household surrounded by housing, food, mobility, education and social connections. No measured relationships or crime predictions.",
+      "asset": "editorial-visuals/economics-of-survival.svg",
+      "type": "original conceptual vector illustration",
+      "creator": "Consonance editorial production, AI-assisted SVG construction",
+      "created": "2026-12-15",
+      "source": "Original geometry created for this edition; no imported imagery, fonts, external assets or data",
+      "rights": "No third-party asset license required; no claim of copyright exclusivity or CC0 dedication",
+      "attribution": "Consonance Intelligence · Conceptual illustration",
+      "evidence": false,
+      "qualification": "Original geometry and source inspected; not documentary or quantitative evidence"
+    },
+    {
+      "slug": "cost-of-living",
+      "title": "The Cost of Living Should Reflect the Cost of Living",
+      "description": "Conceptual architectural section of a residential building supported by three foundations representing operating costs, maintenance and reserves. No cost amounts shown.",
+      "asset": "editorial-visuals/cost-of-living.svg",
+      "type": "original conceptual vector illustration",
+      "creator": "Consonance editorial production, AI-assisted SVG construction",
+      "created": "2026-12-15",
+      "source": "Original geometry created for this edition; no imported imagery, fonts, external assets or data",
+      "rights": "No third-party asset license required; no claim of copyright exclusivity or CC0 dedication",
+      "attribution": "Consonance Intelligence · Conceptual illustration",
+      "evidence": false,
+      "qualification": "Original geometry and source inspected; not documentary or quantitative evidence"
+    },
+    {
+      "slug": "who-controls-intelligence",
+      "title": "Who Controls Intelligence?",
+      "description": "Conceptual illustration of a human-controlled central switch within nested technology and governance systems. Not an assessment of any AI provider.",
+      "asset": "editorial-visuals/who-controls-intelligence.svg",
+      "type": "original conceptual vector illustration",
+      "creator": "Consonance editorial production, AI-assisted SVG construction",
+      "created": "2026-12-15",
+      "source": "Original geometry created for this edition; no imported imagery, fonts, external assets or data",
+      "rights": "No third-party asset license required; no claim of copyright exclusivity or CC0 dedication",
+      "attribution": "Consonance Intelligence · Conceptual illustration",
+      "evidence": false,
+      "qualification": "Original geometry and source inspected; not documentary or quantitative evidence"
+    },
+    {
+      "slug": "a-lifetime-becoming-you",
+      "title": "A Lifetime Becoming You",
+      "description": "Conceptual illustration of an individual represented by a continuous evolving line through distinct moments of communication. No personal records or biometrics.",
+      "asset": "editorial-visuals/a-lifetime-becoming-you.svg",
+      "type": "original conceptual vector illustration",
+      "creator": "Consonance editorial production, AI-assisted SVG construction",
+      "created": "2026-12-15",
+      "source": "Original geometry created for this edition; no imported imagery, fonts, external assets or data",
+      "rights": "No third-party asset license required; no claim of copyright exclusivity or CC0 dedication",
+      "attribution": "Consonance Intelligence · Conceptual illustration",
+      "evidence": false,
+      "qualification": "Original geometry and source inspected; not documentary or quantitative evidence"
+    },
+    {
+      "slug": "lives-not-rows",
+      "title": "Lives, Not Rows",
+      "description": "Conceptual illustration of layered archival documents surrounding a single person-shaped silhouette. These are invented graphic forms, not actual historical documents or portraits.",
+      "asset": "editorial-visuals/lives-not-rows.svg",
+      "type": "original conceptual vector illustration",
+      "creator": "Consonance editorial production, AI-assisted SVG construction",
+      "created": "2026-12-15",
+      "source": "Original geometry created for this edition; no imported imagery, fonts, external assets or data",
+      "rights": "No third-party asset license required; no claim of copyright exclusivity or CC0 dedication",
+      "attribution": "Consonance Intelligence · Conceptual illustration",
+      "evidence": false,
+      "qualification": "Original geometry and source inspected; not documentary or quantitative evidence"
+    }
+  ]
+}
