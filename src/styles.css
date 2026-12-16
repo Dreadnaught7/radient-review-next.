@@ -103,3 +103,14 @@ nav a:hover,.accent,.method-grid span,.section-head>a,.featured-copy>a,.card-cop
 .assignment-questions h2{font:34px 'Instrument Serif',Georgia,serif;margin:0 0 18px}
 .assignment-questions ul{padding-left:22px;line-height:1.75;color:#c0bac7}.assignment-questions li{margin:10px 0}
 @media(max-width:680px){.edition-notice p{display:block}.edition-notice strong{display:block;margin-bottom:5px}.edition-lead .edition-lead-link h2{font-size:clamp(44px,12vw,70px)}.edition-lead .edition-summary{font-size:17px}.assignment-page{padding-top:25px}}
+
+/* Original, explicitly non-documentary editorial illustrations. */
+.editorial-visual{margin:0 0 18px;min-width:0}
+.editorial-visual img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#100e16;border:1px solid var(--editorial-line)}
+.editorial-visual figcaption{color:#b4acbf;font-size:10px;line-height:1.55;margin-top:6px;letter-spacing:.01em}
+.editorial-visual figcaption a{color:var(--editorial-gold);text-decoration:underline}
+.edition-headline .editorial-visual{width:100%;margin-bottom:12px}
+.edition-lead .editorial-visual{margin-bottom:24px}
+.editorial-visual-full{margin:28px 0}
+@media(min-width:981px){.edition-digest .editorial-visual img{aspect-ratio:16/8;object-fit:contain}}
+@media(max-width:680px){.editorial-visual{margin-bottom:14px}.editorial-visual-full{margin:20px 0}}
