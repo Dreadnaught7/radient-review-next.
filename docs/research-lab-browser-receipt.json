@@ -1,0 +1,85 @@
+{
+  "timestamp": "2026-12-17T06:42:48.967060+00:00",
+  "browser": "Microsoft Edge Chromium headless, current repository build; authenticated or mocked content not used",
+  "checks": [
+    {
+      "check": "Current edition preserved",
+      "pass": true
+    },
+    {
+      "check": "Existing editorial feature entry retained",
+      "pass": true
+    },
+    {
+      "check": "Actual editorial route opens interactive research",
+      "pass": true
+    },
+    {
+      "check": "Preview status explicit",
+      "pass": true
+    },
+    {
+      "check": "Real Compendium counts",
+      "pass": true
+    },
+    {
+      "check": "Public grading withheld",
+      "pass": true
+    },
+    {
+      "check": "Vendor product evidence displayed",
+      "pass": true
+    },
+    {
+      "check": "Product filtering actual records",
+      "pass": true
+    },
+    {
+      "check": "No synthetic or invented functional tests",
+      "pass": true
+    },
+    {
+      "check": "Berkeley Lab electricity displayed",
+      "pass": true
+    },
+    {
+      "check": "Water historical evidence",
+      "pass": true
+    },
+    {
+      "check": "Gemini disclosed estimate",
+      "pass": true
+    },
+    {
+      "check": "Consonance proposal claim withheld",
+      "pass": true
+    },
+    {
+      "check": "Reader interactions do not initiate network requests",
+      "pass": true
+    },
+    {
+      "check": "2018 comparison uses documented figure",
+      "pass": true
+    },
+    {
+      "check": "Mobile page has no horizontal overflow",
+      "pass": true
+    },
+    {
+      "check": "Genuine published archive still loads",
+      "pass": true
+    },
+    {
+      "check": "Existing published article body accessible",
+      "pass": true
+    },
+    {
+      "check": "No unhandled browser errors",
+      "pass": true
+    }
+  ],
+  "pass_count": 19,
+  "passed": true,
+  "errors": []
+}
