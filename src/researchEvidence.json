@@ -1,0 +1,37 @@
+{
+  "candidates": 13093,
+  "assessment_subjects": 1968,
+  "evidence": 2099,
+  "product_evidence": [
+    {
+      "name": "Recall.ai meeting bot",
+      "criterion": "override",
+      "source_uri": "https://docs.recall.ai/docs/recording-control",
+      "observed_at": "2026-12-15T14:19:07.977285+00:00",
+      "claim": "Documented pause and stop mechanisms for meeting recording.",
+      "evidence_class": "VENDOR_DOCUMENTATION",
+      "test_status": "DOCUMENTED_NOT_FUNCTIONALLY_TESTED"
+    },
+    {
+      "name": "Recall.ai meeting bot",
+      "criterion": "data_portability",
+      "source_uri": "https://docs.recall.ai/docs/storage-and-playback",
+      "observed_at": "2026-12-15T14:19:07.977285+00:00",
+      "claim": "Documented stored-media access and retention controls; full portability not established.",
+      "evidence_class": "VENDOR_DOCUMENTATION",
+      "test_status": "DOCUMENTED_NOT_FUNCTIONALLY_TESTED"
+    },
+    {
+      "name": "n8n workflow automation",
+      "criterion": "human_authority",
+      "source_uri": "https://blog.n8n.io/production-ai-playbook-human-oversight/",
+      "observed_at": "2026-12-15T14:21:03.124371+00:00",
+      "claim": "Vendor documentation describes human approval before selected AI tool calls; requires correct configuration.",
+      "evidence_class": "VENDOR_DOCUMENTATION",
+      "test_status": "DOCUMENTED_NOT_FUNCTIONALLY_TESTED"
+    }
+  ],
+  "snapshot_date": "2026-12-16",
+  "grading_status": "HOLD",
+  "scope": "Public vendor documentation and inventory counts; no independent product functional-test findings."
+}
